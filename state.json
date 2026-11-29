@@ -194,7 +194,8 @@
     "2026-11-28T08:00",
     "2026-11-28T13:45",
     "2026-11-29T07:30",
-    "2026-11-29T09:15"
+    "2026-11-29T09:15",
+    "2026-11-29T11:00"
   ],
   "recent_daily_hashes": [
     "d04af80574643c7d",
@@ -381,7 +382,8 @@
     "99edc165a5f5cba8",
     "51a02055b2b01429",
     "afe4ce8a9562e9fe",
-    "c8207e2f87e450bd"
+    "c8207e2f87e450bd",
+    "8caccef47feefd62"
   ],
   "history": [
     {
@@ -1943,6 +1945,14 @@
       "kind": "daily",
       "post_id": "18095534129232863",
       "text_hash": "c8207e2f87e450bd"
+    },
+    {
+      "date": "2026-11-29",
+      "planned_time": "11:00",
+      "posted_at": "2026-11-29T21:29:51+09:00",
+      "kind": "daily",
+      "post_id": "17978100822174329",
+      "text_hash": "8caccef47feefd62"
     }
   ],
   "used_text_hashes": [
@@ -2045,6 +2055,7 @@
     "8a8b4034ca43ffe3",
     "8abad7f5b28683a0",
     "8b7f944a0d2ccb10",
+    "8caccef47feefd62",
     "8d95d48dcc15e1be",
     "8ec8909681a9563f",
     "8f9f81eb4c58063a",
