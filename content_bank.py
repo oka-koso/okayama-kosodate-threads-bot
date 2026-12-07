@@ -113,6 +113,7 @@ DAILY_POSTS += EXTRA_DAILY_POSTS
 DAILY_POSTS += NEW_DAILY_POSTS
 
 SITE_PROMOS = [
+    "子どもとプラネタリウム。初めてなら、何を見るかより、お昼寝と重ならない短い回を探すと決めやすいかも。岡山のサイピアで、何分前に着けばいいか、怖くなったらどうするかをまとめました。\n" + SITE_BASE + "articles/sci-pia-first-planetarium.html",
     "岡山市の保育園、候補が多いと場所見るだけでも大変。\n地図から探せるようにまとめてます👇\n" + SITE_BASE,
     "途中入園って、空き状況と申込時期を一緒に見るのが地味に大変。\n岡山市の分、ここにまとめてます👇\n" + SITE_BASE + "tochuu.html",
     "保育園探しで『何から見ればいいんやろ』ってなった時用に、選ぶポイントをまとめてます。\n気になる人どうぞ👇\n" + SITE_BASE + "bibouroku.html",
