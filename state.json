@@ -143,10 +143,10 @@
     "2026-12-17T07:45",
     "2026-12-17T09:45",
     "2026-12-17T13:00",
-    "2026-12-18T07:15"
+    "2026-12-18T07:15",
+    "2026-12-18T09:45"
   ],
   "recent_daily_hashes": [
-    "95bada938596c051",
     "064b593e000c4435",
     "b038f033cfbccac1",
     "d7b37910e9a306cf",
@@ -345,7 +345,8 @@
     "041bea5e1f221207",
     "37b69c781d10b8b8",
     "f9a79b86c4cb6560",
-    "dbf0d54492ec0c8b"
+    "dbf0d54492ec0c8b",
+    "e08d4dd537a28ecf"
   ],
   "history": [
     {
@@ -1491,6 +1492,14 @@
       "kind": "daily",
       "post_id": "17919735762481545",
       "text_hash": "dbf0d54492ec0c8b"
+    },
+    {
+      "date": "2026-12-18",
+      "planned_time": "09:45",
+      "posted_at": "2026-12-18T11:08:48+09:00",
+      "kind": "daily",
+      "post_id": "18117206516150945",
+      "text_hash": "e08d4dd537a28ecf"
     }
   ],
   "used_text_hashes": [
@@ -1683,6 +1692,7 @@
     "df1feb3d8563ed6d",
     "df31e4864979fff2",
     "df4c87df6f9d117c",
+    "e08d4dd537a28ecf",
     "e0edf2191f3d4a78",
     "e1fdbcbfc6bb14df",
     "e36e8c2d1485c01a",
